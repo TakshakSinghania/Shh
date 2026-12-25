@@ -277,6 +277,7 @@ Shh/
 │   ├── room.test.ts        # Tests
 │   └── style.css           # The words on top of the drawing
 ├── public/                 # Icon and link preview picture
+├── vercel.json             # Tells Vercel this is a Vite site
 └── docs/screenshots/       # Pictures in this README
 ```
 
