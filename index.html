@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shh. Takshak’s asleep.</title>
+  <meta name="description" content="Takshak Singhania designs interfaces and builds them. He’s asleep, so his room is doing the portfolio.">
+  <meta name="theme-color" content="#2340c9">
+  <meta property="og:title" content="Shh. Takshak’s asleep.">
+  <meta property="og:description" content="So his room is doing the portfolio.">
+  <meta property="og:url" content="https://shh-takshak.vercel.app/">
+  <meta property="og:image" content="https://shh-takshak.vercel.app/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#hi">Skip to contact</a>
+  <canvas id="room" aria-hidden="true"></canvas>
+  <header>
+    <a class="name" href="#shh">Takshak Singhania</a>
+    <nav aria-label="Main"><button type="button" id="sound" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 34 26" width="34" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 8.5 9 15.5 3 16 23 8.7 17.2 3.2 17Z" fill="currentColor"/><path class="yes" d="M21 9.5q3 3.6.3 7.4M26 5.5q6 7.4.4 15.2"/><path class="no" d="m22 9 8.6 8.4M30.4 8.6 22.3 17.6"/></svg></button><a class="btn" id="wake" href="#hi">Wake him up</a></nav>
+  </header>
+  <main>
+    <section id="shh">
+      <h1 class="sr">Shh. Takshak’s asleep, so his room is doing the portfolio.</h1>
+      <a class="btn" href="#him">Come in, quietly</a>
+    </section>
+    <section id="him">
+      <p class="who">The pillow</p>
+      <h2>That’s him.</h2>
+      <p>He designs interfaces, then he builds them. I know because he mumbles CSS all night. Go on, poke him.</p>
+      <button type="button" class="hot" data-hot="him" aria-label="Poke Takshak"></button>
+    </section>
+    <section id="computer">
+      <p class="who">The computer</p>
+      <h2><span class="keep">Forty-one</span> tabs.</h2>
+      <p id="hint" role="status">And one button he couldn’t get in the middle. It’s keeping me awake. Could you drag it there?</p>
+      <button type="button" class="hot" data-hot="button" aria-label="The button. Move it with the arrow keys." aria-describedby="hint"></button>
+    </section>
+    <section id="bin">
+      <p class="who">The bin</p>
+      <h2>I ate five portfolios.</h2>
+      <p id="taste" role="status">He makes one, squints at it, and feeds it to me. This room is number six.</p>
+      <button type="button" class="btn" id="cough">Cough one up</button>
+    </section>
+    <section id="wall">
+      <p class="who">The wall</p>
+      <h2>The good ones go up on me.</h2>
+      <p>Now showing. All three are real, so you can go in.</p>
+      <ul>
+        <li><a href="https://rickety.vercel.app" target="_blank" rel="noopener">Rickety</a> a café that wobbles</li>
+        <li><a href="https://routewise-seven.vercel.app" target="_blank" rel="noopener">Routewise</a> the short way round town</li>
+        <li><a href="https://sentosa-qr-ordering-client.vercel.app" target="_blank" rel="noopener">Sentosa</a> dinner by QR code</li>
+      </ul>
+    </section>
+    <section id="shelf">
+      <p class="who">The bookworm</p>
+      <h2>He says it’s research.</h2>
+      <p id="plot" role="status">I live where volume ten should be. Pick a series and I’ll tell you how it goes.</p>
+      <div class="picks" id="picks"></div>
+    </section>
+    <section id="guitar">
+      <p class="who">The guitar</p>
+      <h2>He bought me to learn one song.</h2>
+      <p id="dare" role="status">Then he never learned it. Now I hold his towel. You’ve got hands, haven’t you?</p>
+      <button type="button" class="btn" id="strum">Play it</button>
+      <div class="hot" data-hot="strings" aria-hidden="true"></div>
+    </section>
+    <section id="hi">
+      <h2><span class="sr">Hi. </span>I’m Takshak. I’m up.</h2>
+      <p>I’m in my final year at IIIT Bhopal, looking for an internship now or a <span class="keep">full-time</span> job from 2027.</p>
+      <ul class="links">
+        <li><a class="btn" href="mailto:takshaksinghania1@gmail.com">Email me</a></li>
+        <li><a href="https://github.com/TakshakSinghania" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/takshak-singhania" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+  <p id="say" role="status"></p>
+  <aside id="monitor" aria-hidden="true"><div id="screen"></div><p><time>03:12</time><i></i><i></i><i></i><i></i></p></aside>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
