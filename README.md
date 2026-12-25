@@ -23,16 +23,17 @@
 > **CREATIVE FRONT-END & UI/UX SHOWCASE**<br>
 > **Shh** is the portfolio of Takshak Singhania. It's the middle of the night and he's asleep, so his room does the
 > portfolio for him. Your pointer is a torch: wherever it goes, **white pen on blue turns into watercolour** and the
-> furniture wakes up and talks about him. Play the guitar he never learned and **he wakes up**. There are no
-> illustrations, photos, icon packs or sound recordings on the page. Every line is drawn in code, and every sound is
-> worked out in code.
+> furniture wakes up and talks about him. There are no illustrations, photos, icon packs or sound recordings on the
+> page. Every line is drawn in code, and every sound is worked out in code.
+>
+> The night ends at 07:00. **What happens then is only on the site.**
 >
 > 🌐 **Live Demo**: [https://shh-takshak.vercel.app](https://shh-takshak.vercel.app)
 
 <p align="center">
-  <img src="docs/screenshots/opening.webp" alt="A bedroom at night in white pen on blue, with SHH in giant letters on the wall. A torch turns it into watercolour. The view runs past the wall of posters and the guitar, then it is morning: two pieces fall off the wall, SHH becomes HI, and Takshak sits up in bed and waves." width="100%">
+  <img src="docs/screenshots/night-walk.webp" alt="A bedroom at night in white pen on blue, with SHH in giant letters on the wall. A torch turns whatever it touches into watercolour. The view then walks past a lump asleep under a quilt, a tired computer, a grinning bin, a wall of film posters, a shelf of manga and a guitar with long eyelashes." width="100%">
   <br>
-  <sub><b>From SHH to HI.</b> The word on the wall is made of planks. In the morning a few of them fall off, and the rest say hello.</sub>
+  <sub><b>A walk through the night.</b> Everyone in the room is awake except Takshak.</sub>
 </p>
 
 ---
@@ -42,7 +43,6 @@
 - [Overview](#overview)
 - [Visual Showcase](#visual-showcase)
   - [The Night](#the-night)
-  - [The Morning](#the-morning)
   - [On a Phone](#on-a-phone)
 - [Design System](#design-system)
   - [1. Colour](#1-colour)
@@ -73,8 +73,8 @@ Most portfolios are the owner talking about themselves. In **Shh** the owner is 
 - **Light is the interface**: the torch shows what can be touched, and whatever it finds opens its eyes.
 - **Skills are shown, not listed**: a button has to be dragged to the exact middle, the film posters are for
   real projects, and a bookworm sums up CSS as a manga that is thirty-four volumes long.
-- **The visitor ends the story**: playing the guitar wakes him, or he can be woken straight away from the top corner.
-- **The room is a loop**: its last wall is its first one, so the story ends where it began, in daylight.
+- **The visitor ends the night**: he sleeps until somebody wakes him.
+- **The room is a loop**: its last wall is its first one, so the night ends where it began.
 
 ---
 
@@ -117,29 +117,17 @@ Most portfolios are the owner talking about themselves. In **Shh** the owner is 
   <sub><b>The guitar.</b> Six strings to brush with the pointer or a finger. Every brush across them is the next chord of the song, so it always sounds like one.</sub>
 </p>
 
-### The Morning
-
-<p align="center">
-  <img src="docs/screenshots/morning.webp" alt="The same bedroom in full watercolour. The wall says HI, the sun is up, and Takshak sits in bed with curly hair, glasses and a checked shirt, waving." width="100%">
-  <br>
-  <sub><b>07:00.</b> He's up. The furniture pretends it never said a word.</sub>
-</p>
-
 ### On a Phone
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="docs/screenshots/phone-night.webp" alt="Phone screen with SHH above the bed at night" width="100%">
       <br><sub><b>Same room, new angle.</b> The camera reframes every stop for a tall screen.</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="docs/screenshots/phone-shelf.webp" alt="Phone screen with the bookshelf above the bookworm's words" width="100%">
       <br><sub><b>Drawing above, words below.</b> The words and buttons stay within reach of a thumb.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/screenshots/phone-morning.webp" alt="Phone screen with HI on the wall and Takshak waving from bed" width="100%">
-      <br><sub><b>Good morning.</b> HI moves over to make room for him.</sub>
     </td>
   </tr>
 </table>
@@ -150,12 +138,12 @@ Most portfolios are the owner talking about themselves. In **Shh** the owner is 
 
 ### 1. Colour
 
-Two flat colours carry the interface, and swap places when the sun comes up. Everything else is paint.
+Two flat colours carry the interface, and swap places wherever the light falls. Everything else is paint.
 
-| Role | Value | At night | In the morning |
+| Role | Value | In the dark | In the light |
 |---|---|---|---|
-| **Ballpoint** | ![#2340C9](https://img.shields.io/badge/%232340C9-2340C9?style=flat-square) | The dark | Lines, text and buttons |
-| **Paper** | ![#F8F8F5](https://img.shields.io/badge/%23F8F8F5-F8F8F5?style=flat-square) | Lines, text and buttons | The wall |
+| **Ballpoint** | ![#2340C9](https://img.shields.io/badge/%232340C9-2340C9?style=flat-square) | The dark itself | Lines and shading |
+| **Paper** | ![#F8F8F5](https://img.shields.io/badge/%23F8F8F5-F8F8F5?style=flat-square) | Lines, text and buttons | The paper underneath |
 
 Contrast between the two is 7.45:1, either way round. The ten paints have no fixed hex value. Each one is stored as
 how strongly it absorbs red, green and blue light, so it comes out pale where it's thin and deep where it pools.
@@ -164,12 +152,12 @@ how strongly it absorbs red, green and blue light, so it comes out pale where it
 
 One typeface, [Shantell Sans](https://shantellsans.com/), used as a variable font. Body text stays calm. Headings turn
 up its *informality* and *bounce* axes and change them three times in half a second, so big words shimmer like
-hand-drawn animation. SHH and HI aren't type at all: they're planks, nailed to the wall.
+hand-drawn animation. The SHH on the wall isn't type at all: it's made of planks.
 
 ### 3. Motion
 
 - **Alive when still**: lines are redrawn eight times a second with small differences, the way animators "boil" a line.
-- **Everything is on a spring**: poke a thing and it rocks. When a letter falls off the wall, everything near it jumps.
+- **Everything is on a spring**: poke a thing and it rocks until it settles.
 - **Attention is a reward**: eyes open when the light arrives and follow the pointer while it's there.
 - **Off when asked**: with *reduce motion* turned on, the wobble, the springs and the gliding all stop.
 
@@ -205,7 +193,7 @@ details and what he's looking for are always said plainly.
 | **Light** | [`src/stage.ts`](src/stage.ts) | The room is drawn once and coloured twice: white pen on blue, and blue pen with watercolour on paper. One shader chooses between them, and hatches the edge of the light like a drawing |
 | **Watercolour** | [`src/stage.ts`](src/stage.ts) | Each painted shape gets its own patch of paint, with colour gathering at the rim |
 | **Life** | [`src/faces.ts`](src/faces.ts) | Eyes, mouths and arms that anything can wear. They're redrawn every few frames, while the furniture behind them is only drawn once |
-| **Takshak** | [`src/bed.ts`](src/bed.ts) | Drawn after his own avatar: curls, glasses, beard and a checked shirt. At night there's only a lump and four fingers |
+| **Takshak** | [`src/bed.ts`](src/bed.ts) | A lump under a quilt that breathes, four fingers, and some mumbling about CSS |
 | **Sounds** | [`src/foley.ts`](src/foley.ts) | Knocks, creaks, crumples and mumbles built from a few simple materials |
 
 The page loads about 42 kB of JavaScript (gzipped) plus the font. It stayed at 60 frames per second on the Mac it was
@@ -228,7 +216,7 @@ built on.
 |                                                                               |
 |  scroll   -> where the camera stands, and what time it is                     |
 |  pointer  -> the torch, pokes, the button, the strings                        |
-|  guitar   -> the morning                                                      |
+|  guitar   -> the next chord of the song                                       |
 +-------------------------------------------------------------------------------+
         |                              |                              |
         v                              v                              v
@@ -264,7 +252,7 @@ Nothing except the font reaches the visitor's browser from a package.
 Shh/
 ├── index.html              # Every word you need, as real text
 ├── src/
-│   ├── main.ts             # The walk, the torch, the games and the morning
+│   ├── main.ts             # The walk, the torch and the games
 │   ├── pen.ts              # The pen, the paint and the hatching
 │   ├── stage.ts            # Light, dark, watercolour and wobble, in WebGL2
 │   ├── faces.ts            # Eyes, mouths and arms
