@@ -322,9 +322,9 @@ The finished site is plain static files in `dist/`.
 
 ## Deployment
 
-The [live site](https://shh-takshak.vercel.app) runs on Vercel as static files. There is no server, database or
-environment variable, so any static host works. If the address changes, change it in the `og:` lines of
-[`index.html`](index.html) too, because social sites need the full address for the preview picture.
+The [live site](https://shh-takshak.vercel.app) runs on Vercel as static files, and every push to `main` updates it.
+There is no server, database or environment variable, so any static host works. If the address changes, change it in
+the `og:` lines of [`index.html`](index.html) too, because social sites need the full address for the preview picture.
 
 ---
 
